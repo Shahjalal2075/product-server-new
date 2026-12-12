@@ -1,0 +1,145 @@
+{
+ "code": 200,
+ "msg": "success",
+ "data": {
+  "page": 1,
+  "page_size": 20,
+  "total_count": 2000,
+  "keyword": "",
+  "sort": "default",
+  "cat_id": 1031922,
+  "filters": {},
+  "items": [
+   {
+    "item_id": 991188728585,
+    "product_url": "https://detail.1688.com/offer/991188728585.html",
+    "title": "2817桃心太阳镜爱心太阳眼镜果冻色无框心型连体眼镜炫目色彩眼镜",
+    "img": "https://cbu01.alicdn.com/img/ibank/O1CN01l1LMMu23dNfRuPnh4_!!2219960167278-0-cib.jpg",
+    "category_path": [
+     "54",
+     "80"
+    ],
+    "price": "0.60",
+    "price_info": {
+     "price": "0.60",
+     "sale_price": "0.60",
+     "origin_price": ""
+    },
+    "currency": "CNY",
+    "moq": "1",
+    "quantity_begin": "1",
+    "sale_info": {
+     "sale_quantity_90days": "100000+"
+    },
+    "delivery_info": {
+     "area_from": [
+      "浙江",
+      "台州市"
+     ],
+     "free_shipping": false,
+     "ship_in_48h": false
+    },
+    "shop_info": {
+     "company_name": "台州市路桥喜字电子商务商行",
+     "is_powerful_seller": false,
+     "is_super_factory": false,
+     "shop_years": 1,
+     "score_info": {
+      "composite_score": "4.0"
+     }
+    },
+    "item_repurchase_rate": "60%",
+    "low_refund_rate": false,
+    "ship_in_48h": false,
+    "one_piece_min_order": false
+   },
+   {
+    "item_id": 740842253828,
+    "product_url": "https://detail.1688.com/offer/740842253828.html",
+    "title": "2817桃心太阳镜爱心太阳眼镜果冻色无框心型连体眼镜炫目色彩眼镜",
+    "img": "https://cbu01.alicdn.com/img/ibank/O1CN01ngamtu20DmPVLrYzO_!!3961706816-0-cib.jpg",
+    "category_path": [
+     "54",
+     "80"
+    ],
+    "price": "0.60",
+    "price_info": {
+     "price": "0.60",
+     "sale_price": "0.60",
+     "origin_price": ""
+    },
+    "currency": "CNY",
+    "moq": "2",
+    "quantity_begin": "2",
+    "sale_info": {
+     "sale_quantity_90days": "100000+"
+    },
+    "delivery_info": {
+     "area_from": [
+      "浙江",
+      "台州市"
+     ],
+     "free_shipping": false,
+     "ship_in_48h": false
+    },
+    "shop_info": {
+     "company_name": "临海市泉森眼镜有限公司",
+     "is_powerful_seller": false,
+     "is_super_factory": false,
+     "shop_years": 3,
+     "score_info": {
+      "composite_score": "4.5"
+     }
+    },
+    "item_repurchase_rate": "57%",
+    "low_refund_rate": false,
+    "ship_in_48h": false,
+    "one_piece_min_order": false
+   },
+   {
+    "item_id": 819097915075,
+    "product_url": "https://detail.1688.com/offer/819097915075.html",
+    "title": "心型眼镜工厂爱心眼镜糖果果冻色无框心型连体眼镜 炫目色彩眼镜",
+    "img": "https://cbu01.alicdn.com/img/ibank/O1CN01F6AaZL2FUveROQEw9_!!2218247818884-0-cib.jpg",
+    "category_path": [
+     "54",
+     "80"
+    ],
+    "price": "0.65",
+    "price_info": {
+     "price": "0.65",
+     "sale_price": "0.65",
+     "origin_price": ""
+    },
+    "currency": "CNY",
+    "moq": "2",
+    "quantity_begin": "2",
+    "sale_info": {
+     "sale_quantity_90days": "100000+"
+    },
+    "delivery_info": {
+     "area_from": [
+      "浙江",
+      "台州市"
+     ],
+     "free_shipping": false,
+     "ship_in_48h": false
+    },
+    "shop_info": {
+     "company_name": "台州市爱昌眼镜有限公司",
+     "is_powerful_seller": false,
+     "is_super_factory": false,
+     "shop_years": 2,
+     "score_info": {
+      "composite_score": "4.5"
+     }
+    },
+    "item_repurchase_rate": "49%",
+    "low_refund_rate": false,
+    "ship_in_48h": false,
+    "one_piece_min_order": false
+   }
+  ],
+  "has_next_page": true
+ }
+}

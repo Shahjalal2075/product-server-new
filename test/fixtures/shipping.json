@@ -1,0 +1,15 @@
+{
+ "code": 200,
+ "msg": "success",
+ "data": {
+  "shipping_to": "内蒙古",
+  "unit": "kg",
+  "first_unit": 1,
+  "first_unit_fee": 9,
+  "next_unit": 1,
+  "next_unit_fee": 7,
+  "total_quantity": 1,
+  "total_weight": 2,
+  "total_fee": 16
+ }
+}

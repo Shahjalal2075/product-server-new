@@ -1,0 +1,65 @@
+{
+ "code": 200,
+ "msg": "success",
+ "data": {
+  "page": 1,
+  "page_size": 2,
+  "has_next_page": true,
+  "sort": "price_up",
+  "filters": {},
+  "items": [
+   {
+    "item_id": "850588705676",
+    "product_url": "https://detail.1688.com/offer/850588705676.html",
+    "title": "Cross Border DuPont Paper Jelly Bag Tote Bag Large Capacity PVC Waterproof Tote Bag Commuter Mommy Shoulder Bag",
+    "title_origin": "跨境杜邦纸果冻包 托特包 大容量PVC防水手提袋 通勤妈咪单肩包包",
+    "img": "https://cbu01-overseas.1688.com/img/ibank/O1CN01gcU0Tq1f5tqLKLfHI_!!2216856833956-0-cib.jpg",
+    "price": "35.0",
+    "price_info": {
+     "price": "35.0",
+     "price_min": "35.0",
+     "price_max": "35.0"
+    },
+    "currency": "CNY",
+    "quantity_begin": "1",
+    "sale_info": {
+     "sale_quantity_90days": "2880"
+    },
+    "goods_score": "5.0",
+    "shop_info": {
+     "is_gold_manufacturer": false,
+     "is_verified": false
+    },
+    "is_free_shipping": false,
+    "is_new_item": false,
+    "is_hot_item": false
+   },
+   {
+    "item_id": "811949286969",
+    "product_url": "https://detail.1688.com/offer/811949286969.html",
+    "title": "70th Anniversary Dragon Bag Nylon Dumpling Bag Large Capacity Women's Bag Canvas Tote Bag Single Shoulder Handbag Dragon Bag",
+    "title_origin": "70周年龙骧包尼龙饺子包大容量女包包帆布托特包单肩手提包龙骧包",
+    "img": "https://cbu01-overseas.1688.com/img/ibank/O1CN01O5qYiF1q5P7aAs7gm_!!2217496155444-0-cib.jpg",
+    "price": "54.0",
+    "price_info": {
+     "price": "54.0",
+     "price_min": "54.0",
+     "price_max": "54.0"
+    },
+    "currency": "CNY",
+    "quantity_begin": "1",
+    "sale_info": {
+     "sale_quantity_90days": "2235"
+    },
+    "goods_score": "4.9",
+    "shop_info": {
+     "is_gold_manufacturer": false,
+     "is_verified": false
+    },
+    "is_free_shipping": false,
+    "is_new_item": false,
+    "is_hot_item": false
+   }
+  ]
+ }
+}

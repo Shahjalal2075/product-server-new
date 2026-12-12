@@ -1,0 +1,68 @@
+{
+ "code": 200,
+ "msg": "success",
+ "data": {
+  "id": "201149004",
+  "name": "儿童饰品",
+  "name_en": "Children's Jewelry",
+  "level": 1,
+  "children": [
+   {
+    "id": "201545016",
+    "name": "儿童脚饰",
+    "name_en": "Children's Anklets / Foot Jewelry",
+    "level": 2,
+    "has_children": false
+   },
+   {
+    "id": "201151506",
+    "name": "儿童手饰",
+    "name_en": "Children's Bracelets / Rings",
+    "level": 2,
+    "has_children": false
+   },
+   {
+    "id": "201151804",
+    "name": "儿童耳饰",
+    "name_en": "Children's Earrings",
+    "level": 2,
+    "has_children": false
+   },
+   {
+    "id": "201230202",
+    "name": "儿童发饰",
+    "name_en": "Children's Hair Accessories",
+    "level": 2,
+    "has_children": false
+   },
+   {
+    "id": "201148002",
+    "name": "儿童项饰",
+    "name_en": "Children's Necklaces",
+    "level": 2,
+    "has_children": false
+   },
+   {
+    "id": "201229606",
+    "name": "其他儿童饰品及配件",
+    "name_en": "Other Children's Jewelry & Accessories",
+    "level": 2,
+    "has_children": false
+   }
+  ],
+  "parent_id": "54",
+  "has_children": true,
+  "path": [
+   {
+    "id": "54",
+    "name": "服饰配件、饰品",
+    "name_en": "Apparel Accessories & Jewelry"
+   },
+   {
+    "id": "201149004",
+    "name": "儿童饰品",
+    "name_en": "Children's Jewelry"
+   }
+  ]
+ }
+}
