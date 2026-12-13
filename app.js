@@ -87,7 +87,7 @@ export function createApp({ tmapi, cache, config }) {
   const cacheKey = (name, params) =>
     `tm1:${name}:${JSON.stringify(Object.fromEntries(Object.entries(params).filter(([, v]) => v !== undefined).sort()))}`;
 
-  // ------------------------------------------------------------------ categories
+  // ------------------------------------------------------------------- categories
   app.get("/api/categories", async (req, res) => {
     const parent = req.query.parent ? String(req.query.parent) : "";
     if (parent && !CATEGORY_ID_RE.test(parent)) return res.status(400).json({ error: "Invalid category id" });
